@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h2 class="title">Gallery</h2>
+
+    <div class="btn-container">
+      <button onclick="filterImg('all')">All</button>
+      <button onclick="filterImg('nature')">Nature</button>
+      <button onclick="filterImg('painting')">Painting</button>
+    </div>
+
+    <div class="gallery">
+      <div class="img-box show" data-category="nature">
+        <img src="image/image1.jpg" alt="Mountain View"/>
+        <div class="overlay">
+          <h3>Mountain View</h3>
+          <p>Nature</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="nature">
+        <img src="image/image2.jpg" alt="Lotus Pond"/>
+        <div class="overlay">
+          <h3>Lotus Pond</h3>
+          <p>Nature </p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="nature">
+        <img src="image/image3.jpg" />
+        <div class="overlay">
+          <h3>Sunset</h3>
+          <p>Nature</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="nature">
+        <img src="image/image4.jpg" />
+        <div class="overlay">
+          <h3>Evening Scenery</h3>
+          <p>Nature</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="nature">
+        <img src="image/image5.jpg" />
+        <div class="overlay">
+          <h3>Beach View</h3>
+          <p>Nature</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="nature">
+        <img src="image/image6.jpg" />
+        <div class="overlay">
+          <h3>Roses</h3>
+          <p>Nature</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image7.jpg" />
+        <div class="overlay">
+          <h3>Beach</h3>
+          <p>painting</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image8.jpg" />
+        <div class="overlay">
+          <h3>Spring</h3>
+          <p>painting</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image9.jpg" />
+        <div class="overlay">
+          <h3>Sunflower</h3>
+          <p>painting</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image10.jpg" />
+        <div class="overlay">
+          <h3>Flower</h3>
+          <p>painting</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image11.jpg" />
+        <div class="overlay">
+          <h3>Tree</h3>
+          <p>painting</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image12.jpg" />
+        <div class="overlay">
+          <h3>House</h3>
+          <p>painting</p>
+        </div>
+      </div>
+
+      <div class="img-box show" data-category="painting">
+        <img src="image/image13.jpg" />
+        <div class="overlay">
+          <h3>White flower</h3>
+          <p>painting</p>
+        </div>
+      </div>
+    <div class="lightbox" id="lightbox">
+      <span class="close" onclick="closeLightbox()">&times;</span>
+      <img id="lightbox-img" src="" />
+      <div class="lightbox-nav">
+        <span class="prev" onclick="prevImg()">&#10094;</span>
+        <span class="next" onclick="nextImg()">&#10095;</span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
